@@ -89,7 +89,8 @@ Output is in `app/build/outputs/apk/`.
 Spanish - hxgohxrr 
 English - hxgohxrr
 French - Yo-3DS
-
+German - kxmal47
+Japanese - hxgohxrr
 
 ## Architecture
 
