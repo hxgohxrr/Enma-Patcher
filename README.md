@@ -85,6 +85,12 @@ KEY_ALIAS=your_alias
 
 Output is in `app/build/outputs/apk/`.
 
+## Localization
+Spanish - hxgohxrr 
+English - hxgohxrr
+French - Yo-3DS
+
+
 ## Architecture
 
 | Component | Description |
